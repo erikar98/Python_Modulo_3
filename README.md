@@ -110,24 +110,13 @@ Busca un videojuego específico usando su código.
 
 ---
 
-## 4. Buscar videojuego por plataforma
-
-Permite buscar videojuegos por coincidencia parcial.
-
-Ejemplo:
-
-- "play" → PlayStation
-- "xbox" → Xbox Series X
-
----
-
-## 5. Actualizar precio
+## 4. Actualizar precio
 
 Permite modificar el precio de un videojuego.
 
 ---
 
-## 6. Registrar venta
+## 5. Registrar venta
 
 Permite vender videojuegos validando:
 
@@ -140,7 +129,7 @@ También aplica:
 
 ---
 
-## 7. Mostrar estadísticas
+## 6. Mostrar estadísticas
 
 Muestra:
 
@@ -152,16 +141,44 @@ Muestra:
 - videojuego más vendido
 
 ---
+## 7. Eliminar Videojuego
 
-## 8. Inventario bajo
-
-Muestra videojuegos con menos de 3 unidades.
+Elimina el videojuego por código.
 
 ---
 
-## 9. Historial de ventas
+## 8. Buscar Videojuegos por el nombre de la plataforma
+
+Muestra videojuegos que pertenecen a la misma plataforma, no hay que escribir la palabra exacta de la plataforma sino una palabra "clave". Entonces:
+
+| Usuario escribe | Encuentra       |
+| --------------- | --------------- |
+| play            | PlayStation 5   |
+| xbox            | Xbox Series X   |
+| xbox            | Xbox Series S   |
+| series          | Xbox Series X   |
+| series          | Xbox Series S   |
+| switch          | Nintendo Switch |
+| nintendo        | Nintendo Switch |
+
+
+---
+
+## 9. Inventario bajo
+
+Muestra todos los videojuegos con menos de 3 unidades.
+
+---
+
+## 10. Historial de ventas
 
 Muestra todas las ventas realizadas.
+
+---
+
+## 11. Finalizar Programa
+
+Finaliza la ejecucion del programa.
 
 ---
 
@@ -170,7 +187,7 @@ Muestra todas las ventas realizadas.
 Ejecutar:
 
 ```bash
-python nombre_archivo.py
+python tiendaDeVideoJuegos.py
 ```
 
 ---
